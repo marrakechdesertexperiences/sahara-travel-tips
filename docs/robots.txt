@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marrakechdesertexperiences.github.io/sahara-travel-tips/sitemap.xml
