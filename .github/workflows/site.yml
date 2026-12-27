@@ -1,0 +1,42 @@
+name: Build and publish site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build HTML
+        run: |
+          [ -f build.py ] || curl -fsSL https://raw.githubusercontent.com/marrakechdesertexperiences/marrakechdesertexperiences.github.io/main/build.py -o build.py
+          pip install -q pillow
+          python build.py
+      - name: Save generated HTML in docs
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add docs
+          git diff --cached --quiet || git commit -q -m 'Update generated site'
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - uses: actions/deploy-pages@v4
+      - name: Notify Bing and other IndexNow engines
+        run: |
+          sleep 25
+          curl -sS -w 'IndexNow status %{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' --data @indexnow.json https://api.indexnow.org/indexnow || true
