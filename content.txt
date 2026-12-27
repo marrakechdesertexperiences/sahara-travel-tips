@@ -1,0 +1,433 @@
+name: Sahara Travel Tips
+tagline: Plain advice for planning a Moroccan desert trip: season, packing, budget, children and the road.
+origin: https://marrakechdesertexperiences.github.io
+base: /sahara-travel-tips
+theme: notebook
+fonts: family=Archivo+Narrow:wght@700&family=Source+Sans+3:wght@400;700
+icon: #1f2a22 #e9c46a #c2452d
+date: 2026-12-27
+searchhint: packing, cost, children...
+indexnow: 7c1f4e9ab2d84356a0e3b9c85d17f260
+
+=====
+type: home
+slug: home
+title: Sahara Travel Tips: Plan a Morocco Desert Trip Calmly
+desc: Practical Sahara travel tips for Morocco: when to go, what to pack, what a desert tour costs, private or shared, travelling with kids and the road.
+kw: Sahara travel tips, Morocco desert tips, desert tour planning, Morocco Sahara trip
+h1: Plan the desert before you pack for it
+lead: Six short field notes. Each answers one question that decides how good your trip will be.
+img: camel-caravan-sahara | Shadows of camels stretching over rippled sand | Sahara camel shadows on rippled sand
+
+!cards
+
+## Four decisions, in order
+
+- **How many days?** Two for Zagora, three or more for Merzouga.
+- **Which month?** March to May and mid-September to November are the easiest.
+- **Shared or private?** Shared is cheaper for one or two people. Private wins from about four.
+- **Where do you end?** If you fly out of Fes, do not drive back to Marrakech.
+
+Once you have those answers, the {M:desert-tours.php|list of desert tours} becomes short. Most first-time visitors end up comparing two trips: the {T:3-days-shared-marrakech-merzouga|shared 3-day Merzouga tour} and the {T:3-days-marrakech-merzouga-private|private version}.
+
+> These notes are published by a tour operator, Marrakech Desert Experiences. The advice is meant to work even if you book with someone else or go alone.
+
+Q: Is it safe to visit the Moroccan Sahara?
+A: The dune areas around Merzouga and Zagora receive visitors every day. The main risks are heat, cold nights and long drives. Check your government's travel advice before you leave.
+
+Q: Do I need a visa for Morocco?
+A: Many nationalities, including EU, UK, US and Canadian citizens, can stay up to 90 days without one. Confirm the rule for your passport with a Moroccan consulate.
+
+Q: What currency do I need?
+A: Moroccan dirhams, in cash. Cards work in cities and larger hotels, but not in small cafés on the road.
+
+=====
+type: blog
+slug: guides
+title: Sahara Travel Tips | All Desert Planning Notes
+desc: All our desert planning notes on one page: best season, packing list, tour prices, private or shared tours, children in the Sahara and the Atlas road.
+kw: desert travel blog Morocco, Sahara planning, Morocco desert advice
+h1: All field notes
+lead: Read them in any order. The season note and the packing note belong together.
+img: walking-dunes-camel | Walkers with headscarves and backpacks crossing the sand | Walkers in the Moroccan Sahara
+
+!search
+
+!cards
+
+## From notes to dates
+
+When you are ready to look at real departures, compare {M:desert-tours.php#shared|shared tours} with {M:desert-tours.php#private|private tours}. If you only have a free afternoon, the {T:agafay-sunset-camel-dinner-private|Agafay sunset trip} needs almost none of this preparation.
+
+Q: Which note should I read first?
+A: The one about the best time to go. Season changes your packing list, your comfort and your choice of tent.
+
+Q: Do these notes apply to other operators?
+A: Yes. Distances, weather and packing are the same for everybody.
+
+=====
+type: about
+slug: about
+title: About Sahara Travel Tips: Who Writes These Notes
+desc: Sahara Travel Tips is written and published by Marrakech Desert Experiences. Here is how we check facts and why some advice costs us bookings.
+kw: about Sahara Travel Tips, Marrakech Desert Experiences team, Morocco desert experts
+h1: Notes from the road south
+lead: We are Marrakech Desert Experiences. We answer the same desert questions every week, so we wrote the answers down.
+img: desert-group | Guides and visitors talking beside resting camels | Desert guides and visitors in Morocco
+
+## Who we are
+
+A small team from Marrakech and the south that plans routes and drives them. The {M:about.php|company page} explains what we run and from which cities.
+
+## Our rules for these notes
+
+- Say it plainly, including the parts that are uncomfortable.
+- Give a range when a number varies, instead of one confident figure.
+- Name the cheaper choice when it is good enough. For many solo travellers that is the {T:2-days-shared-marrakech-zagora|shared 2-day Zagora trip}.
+
+## How to reach us
+
+Use the contact page here, or the {M:contact.php|main contact form} if you already have dates.
+
+Q: Are the notes sponsored?
+A: No hotel, camp or shop pays to be mentioned. The tours linked here are our own.
+
+Q: When were they last checked?
+A: In December 2026.
+
+=====
+type: contact
+slug: contact
+title: Ask a Desert Travel Question | Sahara Travel Tips
+desc: Send us your question about a Moroccan desert trip by WhatsApp or email: season, health, children, budget or route. We answer in English and French.
+kw: ask Morocco desert question, Sahara trip advice, WhatsApp Morocco travel
+h1: Ask before you book
+lead: No question is too small. People ask us about toilets, spiders and hair dryers, and those are good questions.
+img: men-with-camels | Handler in a turban sitting beside a saddled camel | Camel handler in the Moroccan desert
+
+!form
+
+Your message opens in WhatsApp. We do not store it on this site.
+
+- WhatsApp and phone: +212 601-666821
+- Email: contact@marrakechdesertexperiences.com
+
+## Faster answers
+
+Each tour page lists what is included, day by day. Check the {T:3-days-marrakech-merzouga-private|Merzouga tour details} or the {T:2-days-marrakech-zagora-private|Zagora tour details}. For groups above twenty people, {M:contact.php|write through the main site} so that we can plan the cars.
+
+Q: Can you help if I booked with another company?
+A: We can answer general questions about the route and the season. For your booking, please contact that company.
+
+Q: Do you speak French and Arabic?
+A: Yes, as well as English.
+
+=====
+type: post
+slug: best-time-to-visit-the-sahara
+tag: Season
+title: Best Time to Visit the Sahara in Morocco, Month by Month
+desc: When to visit the Moroccan Sahara: temperatures by season, cold winter nights, summer heat, sand wind, crowds and the months we suggest first.
+kw: best time to visit Sahara Morocco, Merzouga weather, Morocco desert in winter, Morocco desert in summer
+h1: When to go: the Sahara month by month
+lead: October and April are the safe answers. The other ten months are possible too, if you know what you are choosing.
+img: dunes-sunset | Clear evening sky over a dark line of dunes | Best time for the Sahara clear autumn evening
+
+## The year at a glance
+
+| Months | Days | Nights | What it is like |
+| December to February | 15 to 20 °C | Near 0 to 6 °C | Clear light, very cold after dark |
+| March to May | 22 to 33 °C | 8 to 18 °C | Pleasant, with some windy days |
+| June to August | Often above 40 °C | 24 to 28 °C | Hard heat, empty camps |
+| September to November | 24 to 36 °C | 10 to 20 °C | Warm days, calm evenings |
+
+These are typical ranges for the Merzouga area, not a forecast.
+
+## Winter is underrated
+
+The air is clean, the dunes are sharp and the snow on the Atlas makes the drive better. The price you pay is the night. If you own a good jacket and do not mind sleeping in a hat, January is lovely. Snow can delay cars at the Tichka pass, so keep a spare evening before your flight.
+
+## Summer is honest work
+
+In July the sand burns bare feet and the middle of the day is for sleeping. Camel rides move closer to sunset. If summer is your only option, choose a tent with air conditioning. On the {T:2-days-shared-marrakech-zagora|shared Zagora trip} it adds €25 per person. The {T:essaouira-day-trip-private|Atlantic coast at Essaouira} is also a kinder choice in August.
+
+## Wind and sandstorms
+
+Spring brings the most wind. Real sandstorms are short and uncommon, but a dusty afternoon is normal in March and April. A scarf over the nose solves most of it.
+
+## Holidays and Ramadan
+
+Christmas, New Year and Easter fill the good camps weeks ahead. During Ramadan, tours run as usual and visitors can eat, though some roadside cafés close by day. The dates move about eleven days earlier each year.
+
+For a first trip without surprises, pick mid-October or mid-April and take the {T:3-days-marrakech-merzouga-private|3-day route to Merzouga}.
+
+Q: Does it rain in the Sahara?
+A: Rarely, but it does. Autumn can bring sudden storms, and dry rivers can flood for a few hours.
+
+Q: Which month has the clearest stars?
+A: Winter skies are usually the clearest. The phase of the moon matters more than the month, so choose nights near the new moon.
+
+Q: Is December too cold for children?
+A: Not if they have warm layers and a proper bed. Pick a camp with heating or heavy blankets and ask before booking.
+
+=====
+type: post
+slug: what-to-pack-for-the-desert
+tag: Packing
+title: What to Pack for a Morocco Desert Trip: a Short List
+desc: A short packing list for a Moroccan desert tour: clothes by season, shoes for sand, cash, power, medicines and the things you can leave at home.
+kw: what to pack Morocco desert, Sahara packing list, desert tour clothes, Merzouga what to wear
+h1: What to pack for two or three days in the desert
+lead: One small backpack for the camp, everything else in the car. If it does not fit, you probably do not need it.
+img: desert-tent-night | Desert tents and an open canopy at dusk | What to pack for a desert tent night
+
+## The camp bag
+
+- Warm layer and socks, all year. From November to March add a real jacket and a hat.
+- Long, light trousers for the camel.
+- Scarf. Buy one in Marrakech; it works as sun hat, dust mask and pillow cover.
+- Sunscreen, sunglasses and lip balm.
+- Head torch or phone light.
+- Toothbrush, wet wipes and a small pack of tissues.
+- Power bank.
+- One and a half litres of water.
+
+## Shoes
+
+Closed shoes with a flat sole handle the drive, the gorges and the kasbah stairs. In the dunes most people go barefoot at sunset. Leave white trainers in Marrakech, because red sand does not wash out completely.
+
+## Money and papers
+
+Bring your passport or ID, since hotels register guests. Carry the equivalent of €20 to €30 per day in dirhams for lunches, drinks and tips, in small notes. Cash machines exist in Ouarzazate, Tinghir, Erfoud and Zagora, but not at the camps.
+
+## Medicines
+
+Pack your usual medicines in the camp bag and not in the suitcase. Add something for motion sickness and something for an upset stomach. Ask your pharmacist what suits you.
+
+## Leave these at home
+
+- A big suitcase, if you can. A soft bag fits better in the car.
+- A drone. Morocco restricts them, and customs can hold them on arrival.
+- Your sleeping bag. Camps provide bedding.
+
+## Does the tour change the list?
+
+A little. On a {T:2-days-shared-marrakech-zagora|2-day group trip}, space in the minibus is limited, so travel light. On a {T:4-days-marrakech-merzouga-private|4-day private trip} your bags stay in your own car and you can bring a second pair of shoes. If you are crossing to another city, such as {T:3-days-marrakech-to-fes-private|Marrakech to Fes}, all your luggage comes along anyway.
+
+Q: Can I charge my camera at the camp?
+A: Often in the dining tent, and sometimes only for a few hours. Charge in the car during the day and bring a spare battery.
+
+Q: What should women wear in the desert?
+A: Whatever is comfortable and covers you from the sun. In villages on the way, covered shoulders and knees are appreciated.
+
+Q: Do I need malaria tablets?
+A: Morocco is considered malaria-free, so they are not normally advised. Ask a travel clinic about your own case.
+
+=====
+type: post
+slug: private-or-shared-desert-tour
+tag: Choosing
+title: Private or Shared Desert Tour? How to Choose in Morocco
+desc: Shared desert tours in Morocco are cheaper, private ones more flexible. See the real price difference by group size and who should pick which.
+kw: private desert tour Morocco, shared desert tour, group tour Merzouga, small group Sahara tour
+h1: Private or shared: the choice that changes your trip
+lead: Same road, same dunes, different day. The price gap shrinks fast once you are more than three.
+img: camels-walking-dunes | Three camels crossing the top of a dune | Private or shared desert tour camels on a dune
+
+## What the numbers say
+
+These are per-person prices for three days from Marrakech to Merzouga, checked in December 2026.
+
+| Travellers | Shared | Private |
+| 1 | €89 | €780 |
+| 2 | €89 | €425 |
+| 4 | €89 | €315 |
+| 6 | €89 | €255 |
+| 14 to 20 | €89 | €185 |
+
+The two products are not identical. The private price includes a luxury camp and a car for you alone. Check the inclusions on the {T:3-days-shared-marrakech-merzouga|shared tour page} and the {T:3-days-marrakech-merzouga-private|private tour page} side by side.
+
+## What a shared tour feels like
+
+You travel by minibus with people you have not met. There is a timetable. Stops are fixed, lunch is where the group eats, and the slowest person sets the pace. In exchange you pay very little and you often make friends by the fire. Solo travellers tend to enjoy it most.
+
+## What a private tour feels like
+
+You decide when to stop. If the light is good, the car waits. If a child needs a break, nobody sighs. You can ask the driver about his village for an hour. That freedom is what you are paying for, more than the vehicle.
+
+## Choose shared if
+
+- You travel alone or as a couple on a budget.
+- You like company and do not mind an early alarm.
+- You are flexible about hotels.
+
+## Choose private if
+
+- You are four or more.
+- You have children, older parents or a health condition.
+- You care about photography, or you want to change the route.
+
+## The middle way
+
+Some couples take the shared trip and pay extra for a better tent. On the {T:2-days-shared-marrakech-zagora|shared Zagora tour} the luxury upgrade costs €40 per person. It is the cheapest way to buy a good night's sleep.
+
+Q: How many people are in a shared group?
+A: Usually one minibus. Ask for the maximum number before you book, because it differs between operators.
+
+Q: Do shared tours leave every day?
+A: The Merzouga departure listed here is offered daily. Confirm your date before you plan flights around it.
+
+Q: Can a shared tour drop me in Fes?
+A: Yes, there is a separate shared trip that ends in Fes. A normal round trip returns to Marrakech.
+
+=====
+type: post
+slug: desert-tour-cost-morocco
+tag: Budget
+title: How Much Does a Desert Tour in Morocco Cost in 2026?
+desc: Real 2026 prices for Morocco desert tours, what is included, the extras people forget and how to tell a fair low price from a suspicious one.
+kw: desert tour Morocco cost, Merzouga tour price, Marrakech desert tour price, cheap Sahara tour
+h1: What a desert tour really costs
+lead: From €65 for two days to several hundred for a private car. The advertised price is only the first line, so here is the rest of the bill.
+img: caravan-shadows-dunes | Camel shadows on an orange dune face | Morocco desert tour cost camel caravan
+
+## Starting prices
+
+| Trip | From, per person |
+| {T:2-days-shared-marrakech-zagora|2 days, shared, Zagora} | €65 |
+| {T:3-days-shared-marrakech-merzouga|3 days, shared, Merzouga} | €89 |
+| 3 days, shared, ending in Fes | €165 |
+| 3 days, private, Merzouga | €185 in a group of 14 or more |
+| 4 days, private, Merzouga | €265 for large groups |
+
+Private prices depend on how many of you share the car. For two people, the 3-day private trip is €425 each.
+
+## What is normally included
+
+Transport with a driver, the hotel and camp nights, breakfasts, dinners and one camel ride per person.
+
+## What is normally not
+
+- **Lunches.** Around €8 to €15 each at roadside restaurants.
+- **Drinks.** Water, coffee and soft drinks on the way.
+- **Local guides.** Optional at Aït Ben Haddou and in the gorges.
+- **Tips.** Your choice. Many guests give the driver the equivalent of €5 to €10 per day.
+- **Extras in the dunes.** Quad bikes, for example.
+
+A fair estimate is €20 to €30 per person per day on top of the tour price.
+
+## When a price is too low
+
+Every tour burns the same fuel over the same 1,100 km. If an offer sits far below the rest, ask where the money is saved. Common answers are a larger bus, a camp by the road, or long stops in shops that pay commission. Ask for the name of the camp and for the list of inclusions in writing.
+
+## Five ways to spend less
+
+- Travel with friends and split a private car.
+- Avoid Christmas, New Year and Easter.
+- Choose Zagora in place of Merzouga.
+- End in Fes if you are going there anyway, and save the train.
+- Book directly with the people who drive. The {M:desert-tours.php|price list on our main site} shows the rate for each group size.
+
+Q: Is it cheaper to book in Marrakech on arrival?
+A: Sometimes, in quiet months. You then have less time to compare and may be offered whatever has empty seats.
+
+Q: Do children pay full price?
+A: It depends on age and on the type of trip. Give the ages when you ask for a quote.
+
+Q: Can I pay by card?
+A: Payment methods vary by operator. Ask before departure, because there are no card machines in the dunes.
+
+=====
+type: post
+slug: morocco-desert-with-children
+tag: Families
+title: Morocco Desert Trip with Kids: Is It a Good Idea?
+desc: Taking children to the Moroccan Sahara: best ages, long drives, car seats, camel rides, food, cold nights and a route that keeps everyone calm.
+kw: Morocco desert with kids, Sahara family trip, Merzouga with children, family desert tour Morocco
+h1: The Sahara with children
+lead: Children love the desert. They do not love the road to it. Solve the road and the rest is easy.
+img: desert-camp-sunset | Sandy path between shrubs leading to a desert camp | Family desert camp in Morocco at sunset
+
+## What age works?
+
+From about six, children remember the trip and can sit through the drive with help. Between three and five it is possible with four days and a private car. With a baby we would suggest something closer to Marrakech.
+
+## The car
+
+You will spend six to ten hours on the road on some days. A few things help:
+
+- Stop every ninety minutes, even if nobody asks.
+- Order car seats when you book and give each child's weight. Not every vehicle carries them.
+- Give motion sickness medicine before the Tichka pass and not halfway up, if your doctor agrees.
+- Download films. Signal is poor in the valleys.
+
+## Camels and safety
+
+Small children can often ride with a parent, depending on the handler. If a child is afraid, walk. Nobody has to ride. In the dunes set one rule: always stay where you can see the camp. The ridges look alike and children run faster than you expect.
+
+## Food and sleep
+
+Bread, rice, eggs, chicken and fruit are available everywhere. Bring familiar snacks for the drive. Ask for a family tent, and put thick pyjamas in the camp bag, because the temperature falls quickly after sunset.
+
+## A route that suits families
+
+Three days to Merzouga is a lot with young children. We suggest four: the {T:4-days-marrakech-merzouga-private|4-day Merzouga loop} shortens each drive. If you have only two days, the {T:2-days-marrakech-zagora-private|private Zagora trip} avoids the hardest section.
+
+## If the desert is too far
+
+The {T:ourika-valley-day-trip-private|Ourika Valley} has water, stepping stones and a short walk, ninety minutes from the city. For under-fives it is often the happier day.
+
+Q: Are there scorpions or snakes?
+A: They exist, as in any desert, but they avoid busy camps. Shake out shoes in the morning and do not turn over stones.
+
+Q: Is there a doctor nearby?
+A: Rissani and Erfoud have basic medical services, and larger hospitals are several hours away. Travel with insurance and a small first-aid kit.
+
+Q: Can we bring a pushchair?
+A: Leave it in the car. It is useless in sand and hard work on kasbah steps. A baby carrier is better.
+
+=====
+type: post
+slug: tichka-pass-road-stops
+tag: The road
+title: Marrakech to Ouarzazate by the Tichka Pass: Best Stops
+desc: Where to stop between Marrakech and Ouarzazate on the Tizi n'Tichka road: viewpoints, Telouet, Aït Ben Haddou, argan shops and motion sickness.
+kw: Tizi n'Tichka, Marrakech to Ouarzazate road, Tichka pass stops, Telouet kasbah, High Atlas road
+h1: The Tichka road: where to stop and what to skip
+lead: Every desert trip from Marrakech begins with this pass. It is 2,260 metres high, and it deserves more than a photo through the window.
+img: ait-ben-haddou | Earth houses of Aït Ben Haddou above a wide dry riverbed | Aït Ben Haddou stop on the Tichka road
+
+## The shape of the drive
+
+Marrakech to Ouarzazate is about 200 km and takes four hours without long stops. The first hour is flat. Then the road climbs through oak and pine, passes above the trees and crosses to the dry side of the mountains. In a few bends the colour of the country changes from green to rust.
+
+## Stops worth your time
+
+- **A café before Taddert.** Coffee, clean toilets and a last look at green slopes.
+- **The bends above Taddert.** The classic view of the road folded on itself. Ask the driver to pull over somewhere wide.
+- **The pass.** Windy, cold and marked by a sign. Two minutes is enough.
+- **Telouet.** A detour to a decaying palace of the Glaoui family. Painted ceilings inside, ruin outside. Add at least an hour.
+- **Aït Ben Haddou.** The one stop you should not shorten.
+
+## Stops you can skip
+
+Fossil and mineral stalls line the top of the pass. Some pieces are real; many are dyed or carved. Buy because you like the object, not because of what it is said to be.
+
+Argan "cooperatives" on this side of the mountains are usually shops. Argan trees grow mainly towards Agadir and Essaouira.
+
+## If you get carsick
+
+Sit in front, look far ahead and eat something dry. The second half of the climb is the worst part. In a private car, say it early and the driver will slow down.
+
+## Make the road the trip
+
+You can drive over and back in one day with the {T:ouarzazate-ait-ben-haddou-day-trip-private|private trip to Aït Ben Haddou and Ouarzazate}. It is long, but the views run in both directions. If you prefer to keep going, the {T:3-days-marrakech-merzouga-private|3-day Merzouga route} follows the same pass on its first morning, and the {T:2-days-marrakech-zagora-private|2-day Zagora route} turns south after Ouarzazate into the palm groves of the Drâa.
+
+Q: Is the Tichka pass open in winter?
+A: Most days, yes. Snow can close it for a few hours, and occasionally for a day. Barriers at the foot of the pass show whether it is open.
+
+Q: Can I drive it myself?
+A: Yes, if you are used to mountain roads. Avoid driving it at night, and give trucks plenty of room.
+
+Q: Is there another way to the desert?
+A: The Tizi n'Test pass further west is narrower and slower, and it was affected by the 2023 earthquake. Check its condition before you choose it.
